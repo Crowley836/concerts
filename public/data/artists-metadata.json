@@ -9716,20 +9716,21 @@
     "source": "deezer"
   },
   "ghoul": {
-    "name": "ghoul",
+    "name": "Ghoul",
     "normalizedName": "ghoul",
-    "fetchedAt": "2026-10-23T01:22:33.718Z",
+    "fetchedAt": "2026-11-29T04:05:34.824Z",
     "dataSource": "spotify",
     "genres": [
       "thrash metal",
-      "speed metal",
       "death metal",
-      "grindcore"
+      "grindcore",
+      "thrash",
+      "punk"
     ],
     "popularity": 29,
     "spotifyArtistId": "18tW4vhfOqujec0u0U86XI",
     "spotifyArtistUrl": "https://open.spotify.com/artist/18tW4vhfOqujec0u0U86XI",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb2c3008e53ba4b35afdcf1dc0",
+    "image": "https://cdn-images.dzcdn.net/images/artist/dfbf3c30bfd4b4e27aa8fedc902d6343/500x500-000000-80-0-0.jpg",
     "mostPopularAlbum": {
       "name": "Dungeon Bastards",
       "spotifyAlbumId": "7wLiUivWb518zkp9NFHxTD",
@@ -9777,7 +9778,10 @@
         "previewUrl": null,
         "durationMs": 279920
       }
-    ]
+    ],
+    "bio": "There are multiple artists with this name:\n\n1) Ghoul is an American thrash/deathgrind band. They claim to be from \"Creepsylvania,\" a town that's allegedly located in Romania. Obviously, this is not true and the band is, in fact, from Oakland, California. Since forming in 2001, they have released 5 full-lengths, 3 EPs, and also contributed to 3 split releases. Ghoul members Sean \"Bloodbath\" McGrath being \"Digestor\" and Ross Sewage being \"Cremator\" also play in Impaled. Read more on Last.fm",
+    "url": "https://www.last.fm/music/Ghoul",
+    "source": "deezer"
   },
   "the-sword": {
     "name": "The Sword",
@@ -10250,9 +10254,9 @@
     "source": "deezer"
   },
   "with-glen-benton": {
-    "name": "with-glen-benton",
+    "name": "Willy DeVille",
     "normalizedName": "with-glen-benton",
-    "fetchedAt": "2026-10-23T01:22:43.743Z",
+    "fetchedAt": "2026-11-29T04:05:35.862Z",
     "dataSource": "spotify",
     "genres": [
       "classic country"
@@ -10260,7 +10264,7 @@
     "popularity": 65,
     "spotifyArtistId": "59hLmB5DrdihCYtNeFeW1U",
     "spotifyArtistUrl": "https://open.spotify.com/artist/59hLmB5DrdihCYtNeFeW1U",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb64f0f928da3d4ff7746a2df1",
+    "image": "https://cdn-images.dzcdn.net/images/artist/c5351973392dea7abff90ac1566b846d/500x500-000000-80-0-0.jpg",
     "mostPopularAlbum": {
       "name": "Adiós",
       "spotifyAlbumId": "1HSkSa9bBDeReab7autcOo",
@@ -10308,7 +10312,8 @@
         "previewUrl": null,
         "durationMs": 161066
       }
-    ]
+    ],
+    "source": "deezer"
   },
   "bolt-thrower": {
     "name": "Bolt Thrower",
@@ -21705,42 +21710,42 @@
     "genres": [],
     "url": "https://www.last.fm/music/Woodstock+%2799",
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:51.311Z"
+    "fetchedAt": "2026-11-29T04:05:12.843Z"
   },
   "mdf-iv": {
-    "name": "Max Ivory",
-    "image": "https://cdn-images.dzcdn.net/images/artist/994b747104403e74b5b3f26177ba68f1/500x500-000000-80-0-0.jpg",
+    "name": "Mr. Ivex",
+    "image": "https://cdn-images.dzcdn.net/images/artist/27eae54ac88ff968fb01d51a8e5fc082/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:54.418Z"
+    "fetchedAt": "2026-11-29T04:05:15.872Z"
   },
   "mdf-v": {
-    "name": "Mdxv",
-    "image": "https://cdn-images.dzcdn.net/images/artist/05300eaa844c31a3b82d6aa6a0b55319/500x500-000000-80-0-0.jpg",
+    "name": "LDF",
+    "image": "https://cdn-images.dzcdn.net/images/artist/1821367360c82fdd9a688dae194a7f99/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:54.992Z"
+    "fetchedAt": "2026-11-29T04:05:16.285Z"
   },
   "mdf-vi": {
-    "name": "Mads Vinding",
-    "image": "https://cdn-images.dzcdn.net/images/artist/e749e69aae75eab439b50df63a271694/500x500-000000-80-0-0.jpg",
+    "name": "Mc Vine7",
+    "image": "https://cdn-images.dzcdn.net/images/artist/ff540583c126df4c20f2b7080df37214/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:55.528Z"
+    "fetchedAt": "2026-11-29T04:05:17.164Z"
   },
   "mdf-vii": {
-    "name": "MF DOOM",
-    "image": "https://cdn-images.dzcdn.net/images/artist/7dc35cb3ac1a39d02ddad6b153b473dc/500x500-000000-80-0-0.jpg",
+    "name": "MD III",
+    "image": "https://cdn-images.dzcdn.net/images/artist/9abed9a5edf00e01323abe272a217ce9/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:56.066Z"
+    "fetchedAt": "2026-11-29T04:05:17.613Z"
   },
   "mdf-viii": {
-    "name": "Mafiii",
-    "image": "https://cdn-images.dzcdn.net/images/artist/ff98d39e49eab7c1af413929c856125b/500x500-000000-80-0-0.jpg",
+    "name": "MD III",
+    "image": "https://cdn-images.dzcdn.net/images/artist/9abed9a5edf00e01323abe272a217ce9/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:56.526Z"
+    "fetchedAt": "2026-11-29T04:05:18.022Z"
   },
   "legendary-rhythm-blues-cruise-16": {
     "name": "The Legendary Rhythm & Blues Revue",
@@ -21749,14 +21754,14 @@
     "genres": [],
     "url": "https://www.last.fm/music/Legendary+Rhythm",
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:57.881Z"
+    "fetchedAt": "2026-11-29T04:05:19.671Z"
   },
   "mdf-ix": {
-    "name": "Maddix",
-    "image": "https://cdn-images.dzcdn.net/images/artist/d00db62cfb03420816f7779f87d12272/500x500-000000-80-0-0.jpg",
+    "name": "MD X-Spress",
+    "image": "https://cdn-images.dzcdn.net/images/artist/f53ad9a913fa2659495a44f3466d53c5/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:52:58.435Z"
+    "fetchedAt": "2026-11-29T04:05:20.125Z"
   },
   "legendary-rhythm-blues-cruise-18": {
     "name": "The Legendary Rhythm & Blues Revue",
@@ -21765,14 +21770,14 @@
     "genres": [],
     "url": "https://www.last.fm/music/Legendary+Rhythm",
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:00.199Z"
+    "fetchedAt": "2026-11-29T04:05:21.380Z"
   },
   "mdf-x": {
-    "name": "NOFX",
-    "image": "https://cdn-images.dzcdn.net/images/artist/2b7fdd20aa9ea0b9b574f288af485bff/500x500-000000-80-0-0.jpg",
+    "name": "MDFX",
+    "image": "https://cdn-images.dzcdn.net/images/artist/1cbf7bb884632a407e6f81a4dfb7cf2f/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:00.716Z"
+    "fetchedAt": "2026-11-29T04:05:21.799Z"
   },
   "legendary-rhythm-blues-cruise-20": {
     "name": "The Legendary Rhythm & Blues Revue",
@@ -21781,76 +21786,76 @@
     "genres": [],
     "url": "https://www.last.fm/music/Legendary+Rhythm",
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:01.911Z"
+    "fetchedAt": "2026-11-29T04:05:23.301Z"
   },
   "mdf-xi": {
-    "name": "MDR Kinderchor",
-    "image": "https://cdn-images.dzcdn.net/images/artist/004efc99c546600dec138a32dcf57523/500x500-000000-80-0-0.jpg",
+    "name": "MDR Sinfonieorchester",
+    "image": "https://cdn-images.dzcdn.net/images/artist/8bee2d53fece88d6e98e0b2db26dc877/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:02.401Z"
+    "fetchedAt": "2026-11-29T04:05:23.846Z"
   },
   "mdf-xii": {
-    "name": "MF DOOM",
-    "image": "https://cdn-images.dzcdn.net/images/artist/7dc35cb3ac1a39d02ddad6b153b473dc/500x500-000000-80-0-0.jpg",
+    "name": "MD III",
+    "image": "https://cdn-images.dzcdn.net/images/artist/9abed9a5edf00e01323abe272a217ce9/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:03.398Z"
+    "fetchedAt": "2026-11-29T04:05:24.802Z"
   },
   "mdf-xiii": {
-    "name": "Mafiii",
-    "image": "https://cdn-images.dzcdn.net/images/artist/ff98d39e49eab7c1af413929c856125b/500x500-000000-80-0-0.jpg",
+    "name": "MD III",
+    "image": "https://cdn-images.dzcdn.net/images/artist/9abed9a5edf00e01323abe272a217ce9/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:03.902Z"
+    "fetchedAt": "2026-11-29T04:05:25.427Z"
   },
   "mdf-xiv": {
-    "name": "MXIV",
-    "image": "https://cdn-images.dzcdn.net/images/artist/b26412b0533a08a0b3db65c8b092efe3/500x500-000000-80-0-0.jpg",
-    "genres": [],
-    "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:05.347Z"
-  },
-  "mdf-xv": {
     "name": "Mdxv",
     "image": "https://cdn-images.dzcdn.net/images/artist/05300eaa844c31a3b82d6aa6a0b55319/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:05.899Z"
+    "fetchedAt": "2026-11-29T04:05:26.806Z"
   },
-  "mdf-xvi": {
-    "name": "Mc Davi",
-    "image": "https://cdn-images.dzcdn.net/images/artist/2693c44d6747a9cde8def279eff193a7/500x500-000000-80-0-0.jpg",
+  "mdf-xv": {
+    "name": "MD X-Spress",
+    "image": "https://cdn-images.dzcdn.net/images/artist/f53ad9a913fa2659495a44f3466d53c5/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:06.352Z"
+    "fetchedAt": "2026-11-29T04:05:27.264Z"
+  },
+  "mdf-xvi": {
+    "name": "La Favi",
+    "image": "https://cdn-images.dzcdn.net/images/artist/c64713ac0e5f1aba6f8fb26ffb310eb2/500x500-000000-80-0-0.jpg",
+    "genres": [],
+    "source": "deezer",
+    "fetchedAt": "2026-11-29T04:05:28.296Z"
   },
   "mdf-xvii": {
     "name": "MMXVII",
     "image": "https://cdn-images.dzcdn.net/images/artist/86cf9925b6bbaf1196f803a931ab3257/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:06.938Z"
+    "fetchedAt": "2026-11-29T04:05:28.793Z"
   },
   "mdf-xix": {
-    "name": "Maddix",
-    "image": "https://cdn-images.dzcdn.net/images/artist/d00db62cfb03420816f7779f87d12272/500x500-000000-80-0-0.jpg",
+    "name": "MD XXL",
+    "image": "https://cdn-images.dzcdn.net/images/artist/491acc0f2b08a50bf616195df3557fae/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:07.867Z"
+    "fetchedAt": "2026-11-29T04:05:29.829Z"
   },
   "mdf-xx": {
-    "name": "MDXX",
-    "image": "https://cdn-images.dzcdn.net/images/artist/40636b6e635be138a080ac05d05c9f31/500x500-000000-80-0-0.jpg",
+    "name": "MD XXL",
+    "image": "https://cdn-images.dzcdn.net/images/artist/491acc0f2b08a50bf616195df3557fae/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:08.369Z"
+    "fetchedAt": "2026-11-29T04:05:30.763Z"
   },
   "mdf-xxi": {
-    "name": "Maxxi",
-    "image": "https://cdn-images.dzcdn.net/images/artist/907a405ac4782b9eda655d5372f851ac/500x500-000000-80-0-0.jpg",
+    "name": "MD XXL",
+    "image": "https://cdn-images.dzcdn.net/images/artist/491acc0f2b08a50bf616195df3557fae/500x500-000000-80-0-0.jpg",
     "genres": [],
     "source": "deezer",
-    "fetchedAt": "2026-10-25T01:53:08.931Z"
+    "fetchedAt": "2026-11-29T04:05:31.835Z"
   }
 }
