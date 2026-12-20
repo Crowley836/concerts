@@ -7658,17 +7658,44 @@
         "lat": 43.0471919,
         "lng": -76.15170789999999
       }
+    },
+    {
+      "id": "2026-12-13-possessed-by-paul-james",
+      "date": "2026-12-13",
+      "headliner": "Possessed by Paul James",
+      "headlinerNormalized": "possessed-by-paul-james",
+      "genre": "",
+      "genreNormalized": "",
+      "openers": [
+        "Coleman Williams"
+      ],
+      "venue": "Funk and Waffles",
+      "venueNormalized": "funk-and-waffles",
+      "city": "Syracuse",
+      "state": "NY",
+      "cityState": "Syracuse, NY",
+      "isFestival": false,
+      "attendedWith": "Kevin",
+      "year": 2026,
+      "month": 12,
+      "day": 13,
+      "dayOfWeek": "Sunday",
+      "decade": "2020s",
+      "location": {
+        "lat": 43.0481,
+        "lng": -76.1474
+      }
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-12-13T10:24:11.920Z",
-    "totalConcerts": 282,
+    "lastUpdated": "2026-12-20T02:30:21.200Z",
+    "totalConcerts": 283,
     "dateRange": {
       "earliest": "1994-06-06",
-      "latest": "2026-09-04"
+      "latest": "2026-12-13"
     },
-    "uniqueArtists": 164,
-    "uniqueVenues": 88,
+    "uniqueArtists": 165,
+    "uniqueVenues": 89,
     "uniqueCities": 31
   }
 }

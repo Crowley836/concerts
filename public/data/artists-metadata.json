@@ -21857,5 +21857,19 @@
     "genres": [],
     "source": "deezer",
     "fetchedAt": "2026-11-29T04:05:31.835Z"
+  },
+  "possessed-by-paul-james": {
+    "name": "Possessed by Paul James",
+    "image": "https://cdn-images.dzcdn.net/images/artist/b6c8a8821c331b33abfdee00f38889a6/500x500-000000-80-0-0.jpg",
+    "genres": [],
+    "source": "deezer",
+    "fetchedAt": "2026-12-20T02:30:40.455Z"
+  },
+  "coleman-williams": {
+    "name": "Coleman Williams",
+    "image": "https://cdn-images.dzcdn.net/images/artist/5aeb884c2c489379f442c9a73bf44146/500x500-000000-80-0-0.jpg",
+    "genres": [],
+    "source": "deezer",
+    "fetchedAt": "2026-12-20T02:30:44.014Z"
   }
 }
